@@ -114,9 +114,7 @@ h1 {
 h1 em { font-style: normal; color: var(--gruen-tief); }
 .hero-satz { font-size: clamp(1.08rem, 1.8vw, 1.24rem); color: var(--grau); margin: 22px 0 30px; max-width: 32em; }
 .hero-satz strong { color: var(--tinte); }
-.cta-reihe { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 24px; }
-.trust-reihe { display: flex; align-items: center; gap: 12px; color: var(--grau); font-size: .98rem; font-weight: 600; }
-.trust-reihe .sterne { color: var(--stern); letter-spacing: 2px; font-size: 1.08rem; }
+.cta-reihe { display: flex; flex-wrap: wrap; gap: 14px; }
 .hero-bild { position: relative; }
 .hero-bild img {
   border-radius: 20px; box-shadow: 0 32px 70px -22px rgba(34,38,42,.35);
@@ -157,15 +155,11 @@ h2 { font-size: clamp(1.55rem, 3vw, 2.2rem); line-height: 1.18; letter-spacing: 
 .stimme blockquote { font-size: 1rem; color: var(--tinte); }
 .stimme figcaption { color: var(--grau); font-size: .9rem; font-weight: 600; margin-top: auto; }
 .google-badge {
-  margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px;
-  background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius);
-  padding: 18px 22px; box-shadow: var(--schatten-karte); width: fit-content;
+  margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  color: var(--grau); font-size: .92rem;
 }
-.google-badge .g-logo { width: 28px; height: 28px; flex: none; }
-.google-badge .wert { font-size: 1.35rem; font-weight: 800; }
-.google-badge .sterne { color: var(--stern); letter-spacing: 3px; font-size: 1.1rem; }
-.google-badge .badge-text { color: var(--grau); font-size: .95rem; font-weight: 600; }
-.google-badge a { font-weight: 700; }
+.google-badge .g-logo { width: 17px; height: 17px; flex: none; }
+.google-badge a { font-weight: 600; }
 
 /* Galerie */
 .galerie { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
@@ -258,7 +252,9 @@ footer { border-top: 1px solid var(--linie); padding: 28px 0 96px; color: var(--
   -webkit-backdrop-filter: blur(18px) saturate(1.5);
   backdrop-filter: blur(18px) saturate(1.5);
   border-top: 1px solid rgba(34,38,42,.08);
+  transform: translateY(110%); transition: transform .3s ease;
 }
+.sticky-bar.sichtbar { transform: none; }
 .sticky-bar .btn { flex: 1; padding: 14px 10px; font-size: .98rem; }
 
 /* Buchungs-Overlay */
@@ -356,10 +352,6 @@ footer { border-top: 1px solid var(--linie); padding: 28px 0 96px; color: var(--
             05971 6334
           </a>
         </div>
-        <div class="trust-reihe">
-          <span class="sterne">★★★★★</span>
-          <span>4,9 von 5 bei Google</span>
-        </div>
       </div>
       <div class="hero-bild">
         <img src="img/hero.jpg" alt="Kind mit Kuscheltier neben einer lachenden Zahnärztin am Behandlungsstuhl" width="1400" height="933" fetchpriority="high">
@@ -392,13 +384,11 @@ footer { border-top: 1px solid var(--linie); padding: 28px 0 96px; color: var(--
           <figcaption>Cat R. · Google-Rezension</figcaption>
         </figure>
       </div>
-      <div class="google-badge reveal">
+      <p class="google-badge reveal">
         <svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
-        <span class="wert">4,9</span>
-        <span class="sterne" aria-hidden="true">★★★★★</span>
-        <span class="badge-text">Bewertungsdurchschnitt bei Google</span>
+        <span>4,9 von 5 bei Google ·</span>
         <a href="https://www.google.com/maps?cid=13552403788821059793" target="_blank" rel="noopener">Alle Bewertungen lesen</a>
-      </div>
+      </p>
     </div>
   </section>
 
@@ -651,6 +641,19 @@ footer { border-top: 1px solid var(--linie); padding: 28px 0 96px; color: var(--
     revealElemente.forEach(function (el) { io.observe(el); });
   } else {
     revealElemente.forEach(function (el) { el.classList.add('sichtbar'); });
+  }
+
+  /* ----- Sticky-Bar erst nach dem Hero zeigen ----- */
+  var stickyBar = document.querySelector('.sticky-bar');
+  var heroCtas = document.querySelector('.hero .cta-reihe');
+  if (stickyBar && heroCtas && 'IntersectionObserver' in window) {
+    var stickyIo = new IntersectionObserver(function (eintraege) {
+      var letzter = eintraege[eintraege.length - 1];
+      stickyBar.classList.toggle('sichtbar', !letzter.isIntersecting);
+    }, { threshold: 0 });
+    stickyIo.observe(heroCtas);
+  } else if (stickyBar) {
+    stickyBar.classList.add('sichtbar');
   }
 
   /* ----- Dr-Flex-Buchung ----- */
