@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Zahnarzt Rheine | Dr. Pohlmeyer &amp; Partner</title>
+<meta name="description" content="Zahnarztpraxis am Humboldtplatz in Rheine. Zeitnahe Termine, ehrliche Beratung. Jetzt online buchen oder anrufen: 05971 6334.">
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="%236cca98" d="M16.2 3.5c-1.9 0-2.7 1-4.2 1s-2.3-1-4.2-1C4.6 3.5 3 5.9 3 8.4c0 4.8 2.1 12.1 4.3 12.1 1.7 0 1.4-5.4 4.7-5.4s3 5.4 4.7 5.4c2.2 0 4.3-7.3 4.3-12.1 0-2.5-1.6-4.9-4.8-4.9z"/></svg>'>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  ad_storage: 'denied',
+  ad_user_data: 'denied',
+  ad_personalization: 'denied',
+  analytics_storage: 'denied',
+  wait_for_update: 500
+});
+(function () {
+  try {
+    if (localStorage.getItem('lp-consent') === 'granted') {
+      gtag('consent', 'update', {
+        ad_storage: 'granted',
+        ad_user_data: 'granted',
+        ad_personalization: 'granted',
+        analytics_storage: 'granted'
+      });
+    }
+  } catch (e) {}
+})();
+</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KS3HHCRL');</script>
+<style>
+:root {
+  --gruen: #6cca98;
+  --gruen-tief: #2e7d5b;
+  --gruen-nacht: #0c2b1d;
+  --tinte: #22262a;
+  --grau: #5a5f64;
+  --linie: #e6e9e8;
+  --hell: #f5f8f6;
+  --weiss: #ffffff;
+  --stern: #f2a900;
+  --radius: 16px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--tinte);
+  background: var(--weiss);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--gruen-tief); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+section { padding: 72px 0; scroll-margin-top: 80px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  font-size: 1.05rem; font-weight: 700; text-decoration: none; cursor: pointer;
+  border: 0; border-radius: 12px; padding: 16px 28px; transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+.btn-primaer { background: var(--gruen); color: var(--gruen-nacht); box-shadow: 0 6px 18px rgba(108, 202, 152, .35); }
+.btn-primaer:hover { background: #5fc08c; transform: translateY(-1px); }
+.btn-sekundaer { background: var(--weiss); color: var(--tinte); border: 2px solid var(--tinte); }
+.btn-sekundaer:hover { background: var(--tinte); color: var(--weiss); }
+.btn svg { flex: none; }
+
+/* ---------- Header ---------- */
+header {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(255,255,255,.94); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--linie);
+}
+.kopf { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; }
+.marke { font-weight: 800; font-size: 1.02rem; line-height: 1.25; color: var(--tinte); text-decoration: none; }
+.marke span { color: var(--gruen-tief); }
+.kopf-aktionen { display: flex; align-items: center; gap: 18px; }
+.kopf-tel { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--tinte); text-decoration: none; font-size: 1.02rem; }
+.kopf-tel:hover { color: var(--gruen-tief); }
+.kopf .btn { padding: 12px 20px; font-size: .98rem; }
+
+/* ---------- Hero ---------- */
+.hero { padding: 64px 0 72px; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 56px; align-items: center; }
+h1 {
+  font-size: clamp(2.1rem, 4.6vw, 3.3rem);
+  line-height: 1.12; letter-spacing: -.02em; font-weight: 800;
+}
+h1 em { font-style: normal; color: var(--gruen-tief); }
+.hero-satz { font-size: clamp(1.08rem, 1.8vw, 1.25rem); color: var(--grau); margin: 22px 0 30px; max-width: 34em; }
+.hero-satz strong { color: var(--tinte); }
+.cta-reihe { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 26px; }
+.trust-reihe { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; color: var(--grau); font-size: .95rem; font-weight: 600; }
+.trust-reihe .sterne { color: var(--stern); letter-spacing: 2px; font-size: 1.05rem; }
+.hero-bild img { border-radius: var(--radius); box-shadow: 0 24px 60px rgba(34,38,42,.16); aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+
+/* ---------- Sektionen ---------- */
+.sek-kopf { max-width: 640px; margin-bottom: 40px; }
+h2 { font-size: clamp(1.55rem, 3vw, 2.15rem); line-height: 1.2; letter-spacing: -.01em; font-weight: 800; }
+.sek-kopf p { color: var(--grau); margin-top: 10px; font-size: 1.05rem; }
+.hell { background: var(--hell); }
+
+/* Rezensionen */
+.stimmen-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.stimme { background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column; gap: 12px; }
+.stimme .sterne { color: var(--stern); letter-spacing: 3px; font-size: 1.05rem; }
+.stimme blockquote { font-size: 1rem; color: var(--tinte); }
+.stimme figcaption { color: var(--grau); font-size: .9rem; font-weight: 600; }
+.stimmen-mehr { margin-top: 22px; font-size: .95rem; }
+
+/* Ablauf */
+.schritte { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.schritt { background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius); padding: 28px; }
+.schritt .nr { display: inline-flex; width: 44px; height: 44px; border-radius: 12px; background: var(--gruen); color: var(--gruen-nacht); font-weight: 800; font-size: 1.15rem; align-items: center; justify-content: center; margin-bottom: 16px; }
+.schritt h3 { font-size: 1.12rem; margin-bottom: 8px; }
+.schritt p { color: var(--grau); font-size: .98rem; }
+
+/* Galerie */
+.galerie { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.galerie img { border-radius: 12px; aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+
+/* Team */
+.team-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 56px; align-items: center; }
+.team-grid img { border-radius: var(--radius); aspect-ratio: 4 / 5; object-fit: cover; width: 100%; box-shadow: 0 20px 50px rgba(34,38,42,.14); }
+.team-grid p { color: var(--grau); margin-top: 14px; }
+.team-grid p strong { color: var(--tinte); }
+
+/* Leistungen */
+.leistungen-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.leistung { background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius); padding: 26px; }
+.leistung .ikon { width: 46px; height: 46px; border-radius: 12px; background: var(--hell); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+.leistung h3 { font-size: 1.06rem; margin-bottom: 6px; }
+.leistung p { color: var(--grau); font-size: .95rem; }
+
+/* Angst */
+.angst-karte { background: var(--gruen-nacht); color: #eaf6ef; border-radius: 20px; padding: clamp(28px, 5vw, 56px); }
+.angst-karte h2 { color: var(--weiss); }
+.angst-karte p { margin-top: 14px; max-width: 46em; color: #cfe8da; font-size: 1.05rem; }
+.angst-karte .btn { margin-top: 24px; }
+
+/* FAQ */
+.faq details { border-bottom: 1px solid var(--linie); }
+.faq summary {
+  cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center;
+  padding: 20px 0; font-weight: 700; font-size: 1.06rem; gap: 16px;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-size: 1.5rem; color: var(--gruen-tief); font-weight: 600; flex: none; }
+.faq details[open] summary::after { content: "\2212"; }
+.faq details p { color: var(--grau); padding: 0 0 20px; max-width: 52em; }
+
+/* Kontakt */
+.kontakt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.kontakt-karte { background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius); padding: 30px; }
+.kontakt-karte h3 { font-size: 1.15rem; margin-bottom: 16px; }
+.zeiten { display: grid; grid-template-columns: auto 1fr; gap: 8px 22px; font-size: .98rem; }
+.zeiten dt { font-weight: 700; }
+.zeiten dd { color: var(--grau); }
+.zeiten-hinweis { margin-top: 14px; color: var(--grau); font-size: .92rem; }
+.adresse { font-style: normal; font-size: 1.02rem; line-height: 1.7; color: var(--grau); }
+.adresse strong { color: var(--tinte); }
+.kontakt-tel { display: block; font-size: 1.5rem; font-weight: 800; color: var(--tinte); text-decoration: none; margin: 14px 0 20px; }
+.kontakt-tel:hover { color: var(--gruen-tief); }
+
+/* Final CTA */
+.final { background: var(--hell); }
+.final-karte { text-align: center; max-width: 640px; margin: 0 auto; }
+.final-karte p { color: var(--grau); margin: 14px 0 28px; font-size: 1.08rem; }
+.final-karte .cta-reihe { justify-content: center; }
+
+/* Footer */
+footer { border-top: 1px solid var(--linie); padding: 28px 0 96px; color: var(--grau); font-size: .9rem; }
+.fuss { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center; }
+.fuss a { color: var(--grau); }
+
+/* Sticky-Bar mobil */
+.sticky-bar {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 45;
+  display: none; gap: 10px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-top: 1px solid var(--linie);
+}
+.sticky-bar .btn { flex: 1; padding: 14px 10px; font-size: .98rem; }
+
+/* Buchungs-Overlay */
+.overlay {
+  position: fixed; inset: 0; z-index: 100; background: rgba(12, 43, 29, .55);
+  display: none; align-items: stretch; justify-content: center;
+}
+.overlay.offen { display: flex; }
+.overlay iframe { width: 100%; height: 100%; border: 0; background: transparent; }
+.overlay-schliessen {
+  position: absolute; top: 14px; right: 14px; z-index: 101;
+  width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer;
+  background: var(--weiss); color: var(--tinte); font-size: 1.4rem; font-weight: 700; line-height: 1;
+  box-shadow: 0 4px 16px rgba(0,0,0,.25);
+}
+
+/* Consent-Banner */
+.consent {
+  position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 60;
+  display: none; background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius);
+  box-shadow: 0 18px 50px rgba(34,38,42,.22); padding: 20px; max-width: 520px; margin: 0 auto;
+}
+.consent.offen { display: block; }
+.consent p { font-size: .92rem; color: var(--grau); margin-bottom: 14px; }
+.consent-aktionen { display: flex; gap: 10px; }
+.consent-aktionen .btn { flex: 1; padding: 12px 10px; font-size: .95rem; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  section { padding: 56px 0; }
+  .hero { padding: 40px 0 56px; }
+  .hero-grid, .team-grid { grid-template-columns: 1fr; gap: 32px; }
+  .team-grid img { aspect-ratio: 4 / 4.4; }
+  .stimmen-grid, .schritte, .leistungen-grid { grid-template-columns: 1fr; }
+  .galerie { grid-template-columns: 1fr 1fr; }
+  .kontakt-grid { grid-template-columns: 1fr; }
+  .kopf-tel span { display: none; }
+  .kopf .btn { display: none; }
+  .sticky-bar { display: flex; }
+  footer { padding-bottom: 120px; }
+}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KS3HHCRL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<header>
+  <div class="wrap kopf">
+    <a class="marke" href="#">Zahnarztpraxis Rheine<br><span>Dr. Pohlmeyer &amp; Partner</span></a>
+    <div class="kopf-aktionen">
+      <a class="kopf-tel" href="tel:+4959716334">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        <span>05971 6334</span>
+      </a>
+      <button class="btn btn-primaer" onclick="openBooking()">Termin buchen</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Gesunde Zähne. Ehrliche Beratung. <em>Mitten in Rheine.</em></h1>
+        <p class="hero-satz"><strong>Sichern Sie sich jetzt Ihren Wunschtermin:</strong> online in zwei Minuten gebucht oder direkt angerufen. Wir nehmen neue Patienten auf.</p>
+        <div class="cta-reihe">
+          <button class="btn btn-primaer" onclick="openBooking()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+            Termin online buchen
+          </button>
+          <a class="btn btn-sekundaer" href="tel:+4959716334">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            05971 6334
+          </a>
+        </div>
+        <div class="trust-reihe">
+          <span class="sterne">★★★★★</span>
+          <span>4,9 von 5 bei Google</span>
+          <span>Humboldtplatz 16, Rheine</span>
+          <span>Kassen- &amp; Privatpatienten</span>
+        </div>
+      </div>
+      <div class="hero-bild">
+        <img src="img/hero.jpg" alt="Zahnarzt Dr. Pohlmeyer im Gespräch mit einem lächelnden Patienten" width="1600" height="1130" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section class="hell" id="stimmen">
+    <div class="wrap">
+      <div class="sek-kopf">
+        <h2>Das sagen unsere Patienten</h2>
+        <p>Echte Google-Bewertungen, unverändert übernommen und nur gekürzt.</p>
+      </div>
+      <div class="stimmen-grid">
+        <figure class="stimme">
+          <p class="sterne" aria-hidden="true">★★★★★</p>
+          <blockquote>„Diese Praxis ist die beste, bei der ich je war. Die Wartezeiten sind kurz, die Terminvergabe schnell und problemlos.“</blockquote>
+          <figcaption>Maria B. · Google-Rezension</figcaption>
+        </figure>
+        <figure class="stimme">
+          <p class="sterne" aria-hidden="true">★★★★★</p>
+          <blockquote>„Absolute Ausnahmepraxis!!! Ich bin … sehr starker Angstpatient. Ich hab in meinem Leben sehr viele Zahnärzte kennengelernt und kann sagen, die Praxis Pohlmeyer ist mal was Besonderes.“</blockquote>
+          <figcaption>Dennis M. · Google-Rezension</figcaption>
+        </figure>
+        <figure class="stimme">
+          <p class="sterne" aria-hidden="true">★★★★★</p>
+          <blockquote>„Seit ich klein bin, gehe ich in die Praxis und heute wurde mir mal wieder bewiesen, wie toll die Praxis ist! … super freundlich und bemüht, alles für ihre Patienten zu tun.“</blockquote>
+          <figcaption>Cat R. · Google-Rezension</figcaption>
+        </figure>
+      </div>
+      <p class="stimmen-mehr"><a href="https://www.google.com/maps?cid=13552403788821059793" target="_blank" rel="noopener">Alle Bewertungen auf Google lesen</a></p>
+    </div>
+  </section>
+
+  <section id="ablauf">
+    <div class="wrap">
+      <div class="sek-kopf">
+        <h2>In drei Schritten zum Termin</h2>
+        <p>Kein Papierkram, keine Warteschleife, keine Überraschungen.</p>
+      </div>
+      <div class="schritte">
+        <div class="schritt">
+          <span class="nr">1</span>
+          <h3>Termin wählen</h3>
+          <p>Online sehen Sie freie Termine sofort und buchen in zwei Minuten. Oder Sie rufen kurz an: 05971 6334.</p>
+        </div>
+        <div class="schritt">
+          <span class="nr">2</span>
+          <h3>Kennenlernen &amp; Untersuchung</h3>
+          <p>Wir hören zu, schauen gründlich und erklären verständlich, was Ihre Zähne wirklich brauchen.</p>
+        </div>
+        <div class="schritt">
+          <span class="nr">3</span>
+          <h3>Klarer Behandlungsplan</h3>
+          <p>Behandelt wird nur nach Absprache. Die Kosten kennen Sie vor dem ersten Handgriff.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hell" id="praxis">
+    <div class="wrap">
+      <div class="sek-kopf">
+        <h2>Einblicke in unsere Praxis</h2>
+        <p>Moderne Technik, helle Räume und ein Team, das sich Zeit nimmt.</p>
+      </div>
+      <div class="galerie">
+        <img src="img/galerie-1.jpg" alt="Patientengespräch in der Zahnarztpraxis" loading="lazy" width="900" height="600">
+        <img src="img/galerie-2.jpg" alt="Behandlung mit moderner Ausstattung" loading="lazy" width="900" height="600">
+        <img src="img/galerie-3.jpg" alt="Behandlungszimmer der Praxis" loading="lazy" width="900" height="600">
+        <img src="img/galerie-4.jpg" alt="Zahnärztliche Untersuchung" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap team-grid">
+      <img src="img/team.jpg" alt="Dr. Daniel Pohlmeyer und Dr. Julia Pohlmeyer" loading="lazy" width="1100" height="1324">
+      <div>
+        <h2>Ihre Zahnärzte am Humboldtplatz</h2>
+        <p><strong>Dr. Daniel Pohlmeyer und Dr. Julia Pohlmeyer</strong> führen die Praxis gemeinsam, mit Erfahrung, Fortbildung und einem einfachen Grundsatz: Wir behandeln Sie so, wie wir selbst behandelt werden möchten.</p>
+        <p>Manche unserer Patienten kennen wir schon, seit sie als Kinder zum ersten Mal auf dem großen Stuhl saßen. Heute bringen sie ihre eigenen Kinder mit. Genau so verstehen wir Zahnmedizin: die ganze Familie, alles unter einem Dach.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hell" id="leistungen">
+    <div class="wrap">
+      <div class="sek-kopf">
+        <h2>Unsere Leistungen</h2>
+        <p>Von der Vorsorge bis zum Implantat, alles in einer Praxis.</p>
+      </div>
+      <div class="leistungen-grid">
+        <div class="leistung">
+          <div class="ikon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2e7d5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 4c-1.6 0-2.3.8-3.5.8S10.1 4 8.5 4C6 4 4.5 6.1 4.5 8.2c0 3.9 1.7 11 3.6 11 1.4 0 1.2-4.6 3.9-4.6s2.5 4.6 3.9 4.6c1.9 0 3.6-7.1 3.6-11 0-2.1-1.5-4.2-4-4.2z"/></svg></div>
+          <h3>Prophylaxe &amp; Zahnreinigung</h3>
+          <p>Gründliche Vorsorge, damit Bohren gar nicht erst nötig wird.</p>
+        </div>
+        <div class="leistung">
+          <div class="ikon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2e7d5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 4c-1.6 0-2.3.8-3.5.8S10.1 4 8.5 4C6 4 4.5 6.1 4.5 8.2c0 3.9 1.7 11 3.6 11 1.4 0 1.2-4.6 3.9-4.6s2.5 4.6 3.9 4.6c1.9 0 3.6-7.1 3.6-11 0-2.1-1.5-4.2-4-4.2z"/><path d="M12 8.5v6"/></svg></div>
+          <h3>Wurzelbehandlung</h3>
+          <p>Zahn erhalten statt ziehen, mit moderner und schonender Technik.</p>
+        </div>
+        <div class="leistung">
+          <div class="ikon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2e7d5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8l-1 5H9L8 4z"/><path d="M10.5 9 10 13h4l-.5-4M11 13l-.5 7h3L13 13"/></svg></div>
+          <h3>Zahnimplantate</h3>
+          <p>Feste neue Zähne, die sich anfühlen wie die eigenen.</p>
+        </div>
+        <div class="leistung">
+          <div class="ikon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2e7d5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16l1.5-9L10 10l2-5 2 5 3.5-3L19 16z"/><path d="M5 16h14v3H5z"/></svg></div>
+          <h3>Zahnersatz</h3>
+          <p>Kronen, Brücken und Prothesen, die man nicht als solche erkennt.</p>
+        </div>
+        <div class="leistung">
+          <div class="ikon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2e7d5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.3-7-9.5C5 7.5 7 6 9 6c1.3 0 2.4.7 3 1.7C12.6 6.7 13.7 6 15 6c2 0 4 1.5 4 4.5C19 15.7 12 20 12 20z"/></svg></div>
+          <h3>Kinderzahnheilkunde</h3>
+          <p>Erste Besuche ohne Tränen, mit viel Geduld und kleinen Helden.</p>
+        </div>
+        <div class="leistung">
+          <div class="ikon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2e7d5b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div>
+          <h3>Schnelle Hilfe bei Schmerzen</h3>
+          <p>Akute Beschwerden nehmen wir dran, so schnell es geht.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="angst">
+    <div class="wrap">
+      <div class="angst-karte">
+        <h2>Angst vorm Zahnarzt? Verstehen wir.</h2>
+        <p>Weiche Knie im Wartezimmer sind keine Seltenheit und ganz sicher kein Grund, sich zu schämen. Sagen Sie uns einfach, wovor Sie sich fürchten. Wir erklären jeden Schritt, Sie geben das Tempo vor, und behandelt wird erst, wenn Sie bereit sind.</p>
+        <p>Lesen Sie, was Angstpatienten über uns schreiben, oder machen Sie den ersten Schritt gleich jetzt.</p>
+        <button class="btn btn-primaer" onclick="openBooking()">Ersten Termin vereinbaren</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="hell" id="faq">
+    <div class="wrap">
+      <div class="sek-kopf">
+        <h2>Häufige Fragen</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Wie schnell bekomme ich einen Termin?</summary>
+          <p>In der Online-Buchung sehen Sie alle freien Termine sofort und wählen selbst. Bei akuten Schmerzen rufen Sie am besten direkt an, dann finden wir kurzfristig eine Lösung.</p>
+        </details>
+        <details>
+          <summary>Nehmen Sie neue Patienten auf?</summary>
+          <p>Ja. Buchen Sie einfach online einen Termin oder rufen Sie uns an, wir freuen uns auf Sie.</p>
+        </details>
+        <details>
+          <summary>Ich habe Angst vorm Zahnarzt. Was kann ich tun?</summary>
+          <p>Sagen Sie es uns, am besten schon bei der Terminvergabe. Wir nehmen uns mehr Zeit, erklären jeden Schritt und behandeln erst, wenn Sie bereit sind. Viele unserer treuesten Patienten kamen als Angstpatienten zu uns.</p>
+        </details>
+        <details>
+          <summary>Was kommt an Kosten auf mich zu?</summary>
+          <p>Kassenleistungen rechnen wir direkt mit Ihrer Krankenkasse ab. Geht eine Behandlung darüber hinaus, bekommen Sie vorab einen klaren Kostenplan. Es gibt keine Überraschungen.</p>
+        </details>
+        <details>
+          <summary>Wo kann ich parken?</summary>
+          <p>Direkt vor der Praxis am Humboldtplatz finden Sie Parkplätze, nur wenige Gehminuten von der Rheiner Innenstadt.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt">
+    <div class="wrap">
+      <div class="sek-kopf">
+        <h2>Sprechzeiten &amp; Anfahrt</h2>
+      </div>
+      <div class="kontakt-grid">
+        <div class="kontakt-karte">
+          <h3>Sprechzeiten</h3>
+          <dl class="zeiten">
+            <dt>Mo</dt><dd>8.00 - 13.00 Uhr | 14.00 - 18.00 Uhr</dd>
+            <dt>Di</dt><dd>8.00 - 13.00 Uhr | 14.00 - 18.00 Uhr</dd>
+            <dt>Mi</dt><dd>8.00 - 12.00 Uhr | 13.00 - 17.00 Uhr</dd>
+            <dt>Do</dt><dd>8.00 - 12.00 Uhr | 13.00 - 17.00 Uhr</dd>
+            <dt>Fr</dt><dd>8.00 - 12.00 Uhr</dd>
+          </dl>
+          <p class="zeiten-hinweis">und nach Vereinbarung</p>
+        </div>
+        <div class="kontakt-karte">
+          <h3>So finden Sie uns</h3>
+          <address class="adresse">
+            <strong>Zahnarztpraxis Rheine - Dr. Pohlmeyer &amp; Partner</strong><br>
+            Humboldtplatz 16<br>
+            48429 Rheine
+          </address>
+          <a class="kontakt-tel" href="tel:+4959716334">05971 6334</a>
+          <a class="btn btn-sekundaer" href="https://www.google.com/maps?cid=13552403788821059793" target="_blank" rel="noopener">Route in Google Maps planen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap final-karte">
+      <h2>Der nächste Termin ist zwei Minuten entfernt.</h2>
+      <p>Wählen Sie online Ihren Wunschtermin oder rufen Sie kurz durch. Wir kümmern uns um den Rest.</p>
+      <div class="cta-reihe">
+        <button class="btn btn-primaer" onclick="openBooking()">Termin online buchen</button>
+        <a class="btn btn-sekundaer" href="tel:+4959716334">05971 6334 anrufen</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap fuss">
+    <span>© 2026 Zahnarztpraxis Rheine - Dr. Pohlmeyer &amp; Partner</span>
+    <span>
+      <a href="https://www.zahnarztpraxis-pohlmeyer.de/impressum/" target="_blank" rel="noopener">Impressum</a> ·
+      <a href="https://www.zahnarztpraxis-pohlmeyer.de/datenschutz/" target="_blank" rel="noopener">Datenschutz</a>
+    </span>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <a class="btn btn-sekundaer" href="tel:+4959716334">Anrufen</a>
+  <button class="btn btn-primaer" onclick="openBooking()">Termin buchen</button>
+</div>
+
+<div class="overlay" id="buchung" role="dialog" aria-modal="true" aria-label="Online-Terminbuchung">
+  <button class="overlay-schliessen" onclick="closeBooking()" aria-label="Buchung schließen">×</button>
+</div>
+
+<div class="consent" id="consent" role="dialog" aria-label="Cookie-Hinweis">
+  <p>Wir verwenden Cookies, um anonym zu messen, wie Besucher unsere Seite nutzen und ob unsere Werbung wirkt. Details in der <a href="https://www.zahnarztpraxis-pohlmeyer.de/datenschutz/" target="_blank" rel="noopener">Datenschutzerklärung</a>.</p>
+  <div class="consent-aktionen">
+    <button class="btn btn-sekundaer" onclick="setConsent(false)">Ablehnen</button>
+    <button class="btn btn-primaer" onclick="setConsent(true)">Einverstanden</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var HAUPTDOMAIN = 'https://www.zahnarztpraxis-pohlmeyer.de';
+  var EMBED_URL = HAUPTDOMAIN + '/?rest_route=/drflex/v1/booking/website-plugin-api/v1/embed/de';
+
+  /* ----- Consent-Banner ----- */
+  var consentBox = document.getElementById('consent');
+  try {
+    if (!localStorage.getItem('lp-consent')) { consentBox.classList.add('offen'); }
+  } catch (e) {}
+  window.setConsent = function (ok) {
+    try { localStorage.setItem('lp-consent', ok ? 'granted' : 'denied'); } catch (e) {}
+    if (ok) {
+      gtag('consent', 'update', {
+        ad_storage: 'granted',
+        ad_user_data: 'granted',
+        ad_personalization: 'granted',
+        analytics_storage: 'granted'
+      });
+    }
+    consentBox.classList.remove('offen');
+  };
+
+  /* ----- Dr-Flex-Buchung ----- */
+  var overlay = document.getElementById('buchung');
+  var frame = null;
+
+  function istMobil() {
+    return window.innerWidth < 768;
+  }
+
+  window.openBooking = function () {
+    window.dataLayer.push({ event: 'dr_flex_geoeffnet' });
+    if (istMobil()) {
+      window.open(EMBED_URL, '_blank');
+      return;
+    }
+    if (!frame) {
+      frame = document.createElement('iframe');
+      frame.src = EMBED_URL;
+      frame.id = 'dr-flex-embed-frame';
+      frame.setAttribute('allow', 'payment');
+      overlay.appendChild(frame);
+    }
+    overlay.classList.add('offen');
+    document.body.style.overflow = 'hidden';
+  };
+
+  window.closeBooking = function () {
+    overlay.classList.remove('offen');
+    document.body.style.overflow = '';
+  };
+
+  overlay.addEventListener('click', function (e) {
+    if (e.target === overlay) { closeBooking(); }
+  });
+
+  /* ----- Buchungs-Erfolg erfassen ----- */
+  var gebucht = false;
+  function pushBooking() {
+    if (gebucht) { return; }
+    gebucht = true;
+    window.dataLayer.push({ event: 'Terminbuchung', category: 'Dr Flex' });
+  }
+
+  window.addEventListener('message', function (e) {
+    if (e.origin !== HAUPTDOMAIN) { return; }
+    var d = e.data;
+    var text = '';
+    if (typeof d === 'string') {
+      text = d;
+      try {
+        var parsed = JSON.parse(d);
+        if (parsed && parsed.eventAction) {
+          text = String(parsed.eventAction);
+          window.dataLayer.push({ event: 'dr_flex_aktion', aktion: text.slice(0, 80) });
+        }
+      } catch (err) {}
+    } else if (d && typeof d === 'object') {
+      text = String(d.eventAction || d.type || d.event || '');
+      if (d.eventAction) {
+        window.dataLayer.push({ event: 'dr_flex_aktion', aktion: text.slice(0, 80) });
+      }
+    }
+    if (/booking.*(success|complete|confirmed)|appointment.*(booked|created)|(success|confirmed).*booking/i.test(text)) {
+      pushBooking();
+    }
+  }, false);
+})();
+</script>
+</body>
+</html>
