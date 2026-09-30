@@ -677,7 +677,8 @@ footer { border-top: 1px solid var(--linie); padding: 28px 0 96px; color: var(--
   window.openBooking = function () {
     window.dataLayer.push({ event: 'dr_flex_geoeffnet' });
     if (istMobil()) {
-      window.open(EMBED_URL, '_blank');
+      // Eigene Buchungsseite statt nacktem Dr-Flex-Tab: gleiche Bedienung, aber die Buchung wird messbar.
+      window.open('/termin/?v=kennenlernen', '_blank');
       return;
     }
     if (!frame) {
@@ -727,12 +728,12 @@ footer { border-top: 1px solid var(--linie); padding: 28px 0 96px; color: var(--
         window.dataLayer.push({ event: 'dr_flex_aktion', aktion: text.slice(0, 80) });
       }
     }
-    if (/booking.*(success|complete|confirmed)|appointment.*(booked|created)|(success|confirmed).*booking/i.test(text)) {
+    // Dr-Flex meldet den Abschluss als "confirm" (TAN bestaetigt), aeltere Muster bleiben als Reserve.
+    if (/^(confirm|tan_committed|booking_completed)$/i.test(text) || /booking.*(success|complete|confirmed)|appointment.*(booked|created)|(success|confirmed).*booking/i.test(text)) {
       pushBooking();
     }
   }, false);
 })();
 </script>
-    <script src="/assets/status.js" defer></script>
 </body>
 </html>

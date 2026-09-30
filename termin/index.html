@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Termin online buchen | Dr. Pohlmeyer &amp; Partner</title>
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="%23960048"/><path d="M5.5 13.5c1.8 3.2 4 4.8 6.5 4.8s4.7-1.6 6.5-4.8c-2 1.4-4.2 2.1-6.5 2.1s-4.5-.7-6.5-2.1z" fill="%23ffffff"/></svg>'>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  ad_storage: 'denied',
+  ad_user_data: 'denied',
+  ad_personalization: 'denied',
+  analytics_storage: 'denied',
+  wait_for_update: 500
+});
+(function () {
+  try {
+    if (localStorage.getItem('lp-consent') === 'granted') {
+      gtag('consent', 'update', {
+        ad_storage: 'granted',
+        ad_user_data: 'granted',
+        ad_personalization: 'granted',
+        analytics_storage: 'granted'
+      });
+    }
+  } catch (e) {}
+  // Variante der Landingpage mitgeben (fuer den Ads-Test), kommt als ?v=... vom Buchungs-Button.
+  var v = (location.search.match(/[?&]v=([a-z-]+)/) || [])[1];
+  if (v) { window.dataLayer.push({ event: 'lp_variante', lp_variante: v }); }
+})();
+</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KS3HHCRL');</script>
+<style>
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #ffffff; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+.leiste { height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 16px; background: #960048; color: #ffffff; }
+.leiste strong { font-size: 1rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.leiste a { color: #ffffff; font-size: .95rem; font-weight: 600; text-decoration: none; padding: 8px 12px; border: 1.5px solid rgba(255,255,255,.7); border-radius: 10px; white-space: nowrap; }
+iframe { display: block; width: 100%; height: calc(100vh - 52px); height: calc(100dvh - 52px); border: 0; }
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KS3HHCRL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<div class="leiste">
+  <strong>Dr. Pohlmeyer &amp; Partner · Termin buchen</strong>
+  <a href="/" id="zurueck">Zurück</a>
+</div>
+<iframe id="dr-flex-embed-frame" title="Online-Terminbuchung" allow="payment"
+  src="https://www.zahnarztpraxis-pohlmeyer.de/?rest_route=/drflex/v1/booking/website-plugin-api/v1/embed/de"></iframe>
+<script>
+(function () {
+  'use strict';
+  var HAUPTDOMAIN = 'https://www.zahnarztpraxis-pohlmeyer.de';
+
+  // Zurueck: Tab schliessen, wenn er per Button geoeffnet wurde, sonst zur Landingpage.
+  document.getElementById('zurueck').addEventListener('click', function (e) {
+    if (window.opener) { e.preventDefault(); window.close(); }
+  });
+
+  /* ----- Buchungs-Erfolg erfassen (Dr-Flex-Schnittstelle: appointment_opened, send, confirm) ----- */
+  var gebucht = false;
+  function pushBooking() {
+    if (gebucht) { return; }
+    gebucht = true;
+    window.dataLayer.push({ event: 'Terminbuchung', category: 'Dr Flex' });
+  }
+  window.addEventListener('message', function (e) {
+    if (e.origin !== HAUPTDOMAIN) { return; }
+    var d = e.data, text = '';
+    if (typeof d === 'string') {
+      try { var p = JSON.parse(d); if (p && p.eventAction) { text = String(p.eventAction); } } catch (err) {}
+    } else if (d && typeof d === 'object') {
+      text = String(d.eventAction || d.category || '');
+    }
+    if (!text) { return; }
+    window.dataLayer.push({ event: 'dr_flex_aktion', aktion: text.slice(0, 80) });
+    if (/^(confirm|tan_committed|booking_completed)$/i.test(text)) { pushBooking(); }
+  }, false);
+})();
+</script>
+</body>
+</html>
